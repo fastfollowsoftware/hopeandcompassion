@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <!-- Gold gradient for H&C text -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8D08E"/>
+      <stop offset="45%" stop-color="#C8922A"/>
+      <stop offset="100%" stop-color="#A87A1F"/>
+    </linearGradient>
+    <!-- Circular text paths -->
+    <path id="topArc" d="M 60,60 m -48,0 a 48,48 0 1,1 96,0" fill="none"/>
+    <path id="bottomArc" d="M 60,60 m 48,0 a 48,48 0 1,1 -96,0" fill="none"/>
+  </defs>
+
+  <!-- Outer circle -->
+  <circle cx="60" cy="60" r="57" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.5"/>
+  <!-- Inner circle -->
+  <circle cx="60" cy="60" r="42" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="0.75"/>
+
+  <!-- Top arc text -->
+  <text fill="rgba(255,255,255,0.8)" font-size="7" font-family="Georgia, 'Times New Roman', serif" letter-spacing="2.5" font-variant="small-caps">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">HOPE &amp; COMPASSION</textPath>
+  </text>
+
+  <!-- Bottom arc text -->
+  <text fill="rgba(255,255,255,0.8)" font-size="7.5" font-family="Georgia, 'Times New Roman', serif" letter-spacing="3.5">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">EST. 2014</textPath>
+  </text>
+
+  <!-- Decorative dots (left and right) -->
+  <circle cx="14" cy="60" r="1.5" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="106" cy="60" r="1.5" fill="rgba(255,255,255,0.5)"/>
+
+  <!-- H&C text -->
+  <text x="60" y="68" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="url(#gold)">H&amp;C</text>
+</svg>
